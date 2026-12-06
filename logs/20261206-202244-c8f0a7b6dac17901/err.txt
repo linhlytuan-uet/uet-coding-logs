@@ -1,0 +1,81 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-bn2k0h3l\main.py", line 22, in <module>
+    print(uses_only(word, letters))
+          ~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-bn2k0h3l\main.py", line 4, in uses_only
+    a[i]+=1
+    ~^^^
+KeyError: 'b'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-dlwn_bjg\main.py", line 22, in <module>
+    print(uses_only(word, letters))
+          ~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-dlwn_bjg\main.py", line 4, in uses_only
+    a[i]+=1
+    ~^^^
+KeyError: 'a'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-ysxpbx6f\main.py", line 22, in <module>
+    print(uses_only(word, letters))
+          ~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-ysxpbx6f\main.py", line 4, in uses_only
+    a[i]+=1
+    ~^^^
+KeyError: 'r'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-jgpr7jag\main.py", line 22, in <module>
+    print(uses_only(word, letters))
+          ~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-jgpr7jag\main.py", line 4, in uses_only
+    a[i]+=1
+    ~^^^
+KeyError: 'B'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-dmcnoby0\main.py", line 22, in <module>
+    print(uses_only(word, letters))
+          ~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-dmcnoby0\main.py", line 4, in uses_only
+    a[i]+=1
+    ~^^^
+KeyError: 'x'
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-ex2nd4_h\main.py", line 22, in <module>
+    print(uses_only(word, letters))
+          ~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-ex2nd4_h\main.py", line 4, in uses_only
+    a[i]+=1
+    ~^^^
+KeyError: 't'
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-lnjbwb85\main.py", line 22, in <module>
+    print(uses_only(word, letters))
+          ~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-lnjbwb85\main.py", line 4, in uses_only
+    a[i]+=1
+    ~^^^
+KeyError: 'a'
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-so0zbe39\main.py", line 22, in <module>
+    print(uses_only(word, letters))
+          ~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-so0zbe39\main.py", line 4, in uses_only
+    a[i]+=1
+    ~^^^
+KeyError: 'p'
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-x6dk_f05\main.py", line 22, in <module>
+    print(uses_only(word, letters))
+          ~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-x6dk_f05\main.py", line 4, in uses_only
+    a[i]+=1
+    ~^^^
+KeyError: 'x'

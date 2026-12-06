@@ -1,0 +1,45 @@
+=== #1 ===
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-xtf160n1\main.py", line 4
+    a{i}+=1
+     ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-5rq04n2y\main.py", line 4
+    a{i}+=1
+     ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-u2dc0dlb\main.py", line 4
+    a{i}+=1
+     ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-vogmg4bg\main.py", line 4
+    a{i}+=1
+     ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-931t89fp\main.py", line 4
+    a{i}+=1
+     ^
+SyntaxError: invalid syntax
+=== #6 ===
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-0t1zp500\main.py", line 4
+    a{i}+=1
+     ^
+SyntaxError: invalid syntax
+=== #7 ===
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-2d_bmkab\main.py", line 4
+    a{i}+=1
+     ^
+SyntaxError: invalid syntax
+=== #8 ===
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-amj78mlr\main.py", line 4
+    a{i}+=1
+     ^
+SyntaxError: invalid syntax
+=== #9 ===
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-g3ikzxq6\main.py", line 4
+    a{i}+=1
+     ^
+SyntaxError: invalid syntax

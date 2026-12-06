@@ -1,0 +1,35 @@
+=== #1 ===
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-zyfmmyt8\main.py", line 5
+    if(n==1) return 0
+             ^^^^^^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-22iq65gr\main.py", line 5
+    if(n==1) return 0
+             ^^^^^^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-do71t3d4\main.py", line 5
+    if(n==1) return 0
+             ^^^^^^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-_he8mpb9\main.py", line 5
+    if(n==1) return 0
+             ^^^^^^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-bj9mbzdh\main.py", line 5
+    if(n==1) return 0
+             ^^^^^^
+SyntaxError: invalid syntax
+=== #6 ===
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-_780v6qu\main.py", line 5
+    if(n==1) return 0
+             ^^^^^^
+SyntaxError: invalid syntax
+=== #7 ===
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-val81gnb\main.py", line 5
+    if(n==1) return 0
+             ^^^^^^
+SyntaxError: invalid syntax
