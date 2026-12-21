@@ -1,0 +1,30 @@
+=== #1 ===
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-iect9tsm\main.py", line 10
+    for i in 
+             ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-q6ogz53i\main.py", line 10
+    for i in 
+             ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-9oc22odv\main.py", line 10
+    for i in 
+             ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-bdweivgc\main.py", line 10
+    for i in 
+             ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-h4h1fy9q\main.py", line 10
+    for i in 
+             ^
+SyntaxError: invalid syntax
+=== #6 ===
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-tnsfsb18\main.py", line 10
+    for i in 
+             ^
+SyntaxError: invalid syntax

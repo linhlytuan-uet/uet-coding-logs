@@ -1,0 +1,29 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-s_vbh4gn\main.py", line 2, in <module>
+    print(f"{9/5*C+32::.2f}")
+            ^^^^^^^^^^^^^^^
+ValueError: Invalid format specifier ':.2f' for object of type 'float'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-5i8wo082\main.py", line 2, in <module>
+    print(f"{9/5*C+32::.2f}")
+            ^^^^^^^^^^^^^^^
+ValueError: Invalid format specifier ':.2f' for object of type 'float'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-_5an8l8x\main.py", line 1, in <module>
+    C = int(input())
+ValueError: invalid literal for int() with base 10: '36.5'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-zkgam__g\main.py", line 2, in <module>
+    print(f"{9/5*C+32::.2f}")
+            ^^^^^^^^^^^^^^^
+ValueError: Invalid format specifier ':.2f' for object of type 'float'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-bbxjoq4l\main.py", line 2, in <module>
+    print(f"{9/5*C+32::.2f}")
+            ^^^^^^^^^^^^^^^
+ValueError: Invalid format specifier ':.2f' for object of type 'float'

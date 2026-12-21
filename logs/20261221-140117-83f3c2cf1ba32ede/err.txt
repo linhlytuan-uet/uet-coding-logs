@@ -1,0 +1,30 @@
+=== #1 ===
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-bcu5z7c1\main.py", line 15
+    if(check(i)==0)
+                   ^
+SyntaxError: expected ':'
+=== #2 ===
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-0mep7q81\main.py", line 15
+    if(check(i)==0)
+                   ^
+SyntaxError: expected ':'
+=== #3 ===
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-aalt0sp2\main.py", line 15
+    if(check(i)==0)
+                   ^
+SyntaxError: expected ':'
+=== #4 ===
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-bv8sz85o\main.py", line 15
+    if(check(i)==0)
+                   ^
+SyntaxError: expected ':'
+=== #5 ===
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-7vf06cqz\main.py", line 15
+    if(check(i)==0)
+                   ^
+SyntaxError: expected ':'
+=== #6 ===
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-v0n_d3hd\main.py", line 15
+    if(check(i)==0)
+                   ^
+SyntaxError: expected ':'

@@ -1,0 +1,60 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-v4e199yf\main.py", line 11, in <module>
+    for j in d.items:
+             ^^^^^^^
+TypeError: 'builtin_function_or_method' object is not iterable
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-sf365392\main.py", line 11, in <module>
+    for j in d.items:
+             ^^^^^^^
+TypeError: 'builtin_function_or_method' object is not iterable
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-ozkanzbx\main.py", line 11, in <module>
+    for j in d.items:
+             ^^^^^^^
+TypeError: 'builtin_function_or_method' object is not iterable
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-6n4gq8_t\main.py", line 11, in <module>
+    for j in d.items:
+             ^^^^^^^
+TypeError: 'builtin_function_or_method' object is not iterable
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-4ejj5btr\main.py", line 11, in <module>
+    for j in d.items:
+             ^^^^^^^
+TypeError: 'builtin_function_or_method' object is not iterable
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-cs29qehw\main.py", line 11, in <module>
+    for j in d.items:
+             ^^^^^^^
+TypeError: 'builtin_function_or_method' object is not iterable
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-4se6ov98\main.py", line 11, in <module>
+    for j in d.items:
+             ^^^^^^^
+TypeError: 'builtin_function_or_method' object is not iterable
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-j_lil8go\main.py", line 11, in <module>
+    for j in d.items:
+             ^^^^^^^
+TypeError: 'builtin_function_or_method' object is not iterable
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-r8la1t__\main.py", line 11, in <module>
+    for j in d.items:
+             ^^^^^^^
+TypeError: 'builtin_function_or_method' object is not iterable
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-qba4u9j6\main.py", line 11, in <module>
+    for j in d.items:
+             ^^^^^^^
+TypeError: 'builtin_function_or_method' object is not iterable

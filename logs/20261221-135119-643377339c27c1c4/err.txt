@@ -1,0 +1,36 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-qgc6xeg9\main.py", line 5, in <module>
+    if a%i==0:
+       ~^~
+ZeroDivisionError: division by zero
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-ghcfcror\main.py", line 5, in <module>
+    if a%i==0:
+       ~^~
+ZeroDivisionError: division by zero
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-tgnujjr3\main.py", line 5, in <module>
+    if a%i==0:
+       ~^~
+ZeroDivisionError: division by zero
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-xiymq3re\main.py", line 5, in <module>
+    if a%i==0:
+       ~^~
+ZeroDivisionError: division by zero
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-dflo8kxy\main.py", line 5, in <module>
+    if a%i==0:
+       ~^~
+ZeroDivisionError: division by zero
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-heumq1yp\main.py", line 5, in <module>
+    if a%i==0:
+       ~^~
+ZeroDivisionError: division by zero

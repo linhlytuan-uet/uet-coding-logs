@@ -1,0 +1,60 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-7pw7ckiu\main.py", line 1, in <module>
+    x0,y0 = float(input().split())
+            ~~~~~^^^^^^^^^^^^^^^^^
+TypeError: float() argument must be a string or a real number, not 'list'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-3z9ms9j6\main.py", line 1, in <module>
+    x0,y0 = float(input().split())
+            ~~~~~^^^^^^^^^^^^^^^^^
+TypeError: float() argument must be a string or a real number, not 'list'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-wvysph43\main.py", line 1, in <module>
+    x0,y0 = float(input().split())
+            ~~~~~^^^^^^^^^^^^^^^^^
+TypeError: float() argument must be a string or a real number, not 'list'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-b46jcmsh\main.py", line 1, in <module>
+    x0,y0 = float(input().split())
+            ~~~~~^^^^^^^^^^^^^^^^^
+TypeError: float() argument must be a string or a real number, not 'list'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-fc95sqx4\main.py", line 1, in <module>
+    x0,y0 = float(input().split())
+            ~~~~~^^^^^^^^^^^^^^^^^
+TypeError: float() argument must be a string or a real number, not 'list'
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-4uivzzsl\main.py", line 1, in <module>
+    x0,y0 = float(input().split())
+            ~~~~~^^^^^^^^^^^^^^^^^
+TypeError: float() argument must be a string or a real number, not 'list'
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-4f33pvnr\main.py", line 1, in <module>
+    x0,y0 = float(input().split())
+            ~~~~~^^^^^^^^^^^^^^^^^
+TypeError: float() argument must be a string or a real number, not 'list'
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-76m4pq8k\main.py", line 1, in <module>
+    x0,y0 = float(input().split())
+            ~~~~~^^^^^^^^^^^^^^^^^
+TypeError: float() argument must be a string or a real number, not 'list'
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-cbwz4oj7\main.py", line 1, in <module>
+    x0,y0 = float(input().split())
+            ~~~~~^^^^^^^^^^^^^^^^^
+TypeError: float() argument must be a string or a real number, not 'list'
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-0lwd6k_l\main.py", line 1, in <module>
+    x0,y0 = float(input().split())
+            ~~~~~^^^^^^^^^^^^^^^^^
+TypeError: float() argument must be a string or a real number, not 'list'

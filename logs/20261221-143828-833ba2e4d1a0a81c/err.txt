@@ -1,0 +1,50 @@
+=== #1 ===
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-o7vgklyh\main.py", line 13
+    res.apend(j[0]):
+                   ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-ybhpc_h6\main.py", line 13
+    res.apend(j[0]):
+                   ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-7reok_0n\main.py", line 13
+    res.apend(j[0]):
+                   ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-opw6c6p6\main.py", line 13
+    res.apend(j[0]):
+                   ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-ngfq94tf\main.py", line 13
+    res.apend(j[0]):
+                   ^
+SyntaxError: invalid syntax
+=== #6 ===
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-zlkymn6b\main.py", line 13
+    res.apend(j[0]):
+                   ^
+SyntaxError: invalid syntax
+=== #7 ===
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-zjj5rncn\main.py", line 13
+    res.apend(j[0]):
+                   ^
+SyntaxError: invalid syntax
+=== #8 ===
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-ghbehgav\main.py", line 13
+    res.apend(j[0]):
+                   ^
+SyntaxError: invalid syntax
+=== #9 ===
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-8aa1wulq\main.py", line 13
+    res.apend(j[0]):
+                   ^
+SyntaxError: invalid syntax
+=== #10 ===
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-bi4b_ce0\main.py", line 13
+    res.apend(j[0]):
+                   ^
+SyntaxError: invalid syntax

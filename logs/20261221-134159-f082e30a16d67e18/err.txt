@@ -1,0 +1,29 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-k4n1ij79\main.py", line 2, in <module>
+    print(f"{9/5*c+32::.2f}")
+                 ^
+NameError: name 'c' is not defined. Did you mean: 'C'?
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-vf39mj10\main.py", line 2, in <module>
+    print(f"{9/5*c+32::.2f}")
+                 ^
+NameError: name 'c' is not defined. Did you mean: 'C'?
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-cot41m9u\main.py", line 1, in <module>
+    C = int(input())
+ValueError: invalid literal for int() with base 10: '36.5'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-03_gu160\main.py", line 2, in <module>
+    print(f"{9/5*c+32::.2f}")
+                 ^
+NameError: name 'c' is not defined. Did you mean: 'C'?
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\AppData\Local\Temp\py-run-2ymlqcv5\main.py", line 2, in <module>
+    print(f"{9/5*c+32::.2f}")
+                 ^
+NameError: name 'c' is not defined. Did you mean: 'C'?
